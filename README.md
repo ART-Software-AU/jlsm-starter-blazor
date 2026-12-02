@@ -142,7 +142,7 @@ component, once or once per placement. A datasource on any other contract is log
 and emits nothing. Upgrade the app, republish every graph, then upgrade the package.
 
 Some features kept contract 2, so an older package does not warn: it leaves the property out, or publishes it
-as before. If any of these is missing from your page, use 1.3.0 or later.
+as before. If any of these is missing from your page, use 1.4.0 or later.
 
 - A list that repeats over the items a page field selects, such as an Article's `about` bound to its tags, or
   over the items of a component on the page. It needs the datasource's `jlsmRepeats` field, which a graph
@@ -152,6 +152,9 @@ as before. If any of these is missing from your page, use 1.3.0 or later.
 - An entry of a repeated list whose required value is empty. 1.3.0 leaves the entry out; an older package
   publishes it without that value.
 - A graph that describes a component. An older package does not know contract 3 and publishes nothing for it.
+- An entry of a repeated list that publishes its item's URL or its position, or builds its `@id` from the item,
+  a value published as plain text, and an object pointing at the item a page field selects. 1.4.0 publishes
+  them; an older package leaves them out.
 
 ## Checking it
 
