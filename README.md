@@ -139,7 +139,7 @@ This package reads contracts **2** and **3**. A graph for pages is on contract 2
 `jsonTemplate`, `references`, `jlsmSiteRoot`, `jlsmDefaultLanguage` and `jlsmContract`. A graph that describes
 a component is on contract 3 and also carries `jlsmComponent`; it publishes only on pages that place that
 component, once or once per placement. A datasource on any other contract is logged once at warning level
-and emits nothing. Upgrade the app, republish every graph, then upgrade the package.
+and emits nothing. Upgrade the app, rebuild every graph, then upgrade the package.
 
 Some features kept contract 2, so an older package does not warn: it leaves the property out, or publishes it
 as before. If any of these is missing from your page, use 1.4.0 or later.
@@ -155,6 +155,9 @@ as before. If any of these is missing from your page, use 1.4.0 or later.
 - An entry of a repeated list that publishes its item's URL or its position, or builds its `@id` from the item,
   a value published as plain text, and an object pointing at the item a page field selects. 1.4.0 publishes
   them; an older package leaves them out.
+
+1.5.0 rewords the notes an author sees in Pages when a graph gives a page no entry. It adds no property to
+what a page publishes.
 
 ## Checking it
 
