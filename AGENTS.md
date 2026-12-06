@@ -12,7 +12,7 @@ SitecoreAI Blazor SDK. Follow the steps in order and change nothing else.
    - Otherwise add `<SectionContent SectionName="HeadLayout"> <JsonLdScript /> </SectionContent>`.
    - If `App.razor` has no outlet in `<head>`, add `<SectionOutlet SectionName="HeadLayout" />` there.
 3. In the rendering host's project, run `dotnet add package JLSM.JsonLd.Blazor`, or add
-   `<PackageReference Include="JLSM.JsonLd.Blazor" Version="1.5.0" />` to its project file. The package is
+   `<PackageReference Include="JLSM.JsonLd.Blazor" Version="1.6.0" />` to its project file. The package is
    not on nuget.org yet: it is on the PING Works feed `https://pkgs.dev.azure.com/ping-works/_packaging/VSTS/nuget/v3/index.json`,
    which the host already uses for `PINGWorks.SitecoreAI.BlazorSDK`. If the host's `nuget.config` has a
    `packageSourceMapping`, add `<package pattern="JLSM.*" />` to the `packageSource` for that feed, beside its

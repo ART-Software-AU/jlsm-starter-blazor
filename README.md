@@ -159,6 +159,9 @@ as before. If any of these is missing from your page, use 1.4.0 or later.
 1.5.0 rewords the notes an author sees in Pages when a graph gives a page no entry. It adds no property to
 what a page publishes.
 
+1.6.0 changes nothing a page publishes. It moves the rule for comparing Sitecore item ids into the package,
+so the head and JSON-LD Schema Manager read one id the same way however it is spelt.
+
 ## Checking it
 
 On a published page, view the source: there should be exactly one `application/ld+json` script, in the
